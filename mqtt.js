@@ -1,21 +1,13 @@
 // ---------------------------------------------------------
 // CONFIGURAZIONE BROKER MQTT (WebSocket)
 // ---------------------------------------------------------
-//const broker = "e46684488ad3440aa9f0b18d79db6b87.s1.eu.hivemq.cloud";
-//const port = 8884;
-const useTLS = true;
 
-//const mqtt_user = "leo453";
-//const mqtt_pass = "bsfg805NG";
+const useTLS = true;
 
 const broker = "broker.connectmq.com";
 const port = 8084;
-
 const mqtt_user = "cmq_c5x5rztyxs85";
 const mqtt_pass = "PzuJQa5Brc4qq92p5Zgut44q";
-
-
-
 
 
 const announce_topic = "wifi_terminal/announce";
