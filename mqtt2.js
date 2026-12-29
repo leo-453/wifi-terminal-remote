@@ -6,10 +6,10 @@
 // CONFIGURAZIONE BROKER MQTT (WebSocket) - DEFAULT
 // ---------------------------------------------------------
 const DEFAULT_MQTT = {
-    broker: "e46684488ad3440aa9f0b18d79db6b87.s1.eu.hivemq.cloud",
+    broker: "broker.connectmq.com"",
     port: 8884,
-    user: "leo453",
-    pass: "bsfg805NG"
+    user: "cmq_c5x5rztyxs85leo453",
+    pass: "PzuJQa5Brc4qq92p5Zgut44q"
 };
 
 // Parametri MQTT impostati dalla UI remota
