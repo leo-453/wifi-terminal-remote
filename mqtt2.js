@@ -39,18 +39,18 @@ const CLIENT_ID_PREFIX = "connectmq_client_688992_";
 
 let remoteClientID = localStorage.getItem("remoteClientID");
 
-//if (!remoteClientID) {
-//    remoteClientID = "REMOTE_" + Math.random().toString(36).substring(2, 10).toUpperCase();
-//    localStorage.setItem("remoteClientID", remoteClientID);
-//}
-if (!remoteClientID || !remoteClientID.startsWith(CLIENT_ID_PREFIX)) {
-    remoteClientID =
-        CLIENT_ID_PREFIX +
-        "web_" +
-        Math.random().toString(36).substring(2, 10);
-
+if (!remoteClientID) {
+    remoteClientID = "REMOTE_" + Math.random().toString(36).substring(2, 10).toUpperCase();
     localStorage.setItem("remoteClientID", remoteClientID);
 }
+//if (!remoteClientID || !remoteClientID.startsWith(CLIENT_ID_PREFIX)) {
+//    remoteClientID =
+//        CLIENT_ID_PREFIX +
+//        "web_" +
+//        Math.random().toString(36).substring(2, 10);
+
+//    localStorage.setItem("remoteClientID", remoteClientID);
+//}
 
 // ---------------------------------------------------------
 // STATO UI
