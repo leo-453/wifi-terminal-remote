@@ -6,7 +6,7 @@
 // CONFIGURAZIONE BROKER MQTT (WebSocket) - DEFAULT
 // ---------------------------------------------------------
 const DEFAULT_MQTT = {
-    broker: "broker.connectmq.com"",
+    broker: "broker.connectmq.com",
     port: 8884,
     user: "cmq_c5x5rztyxs85leo453",
     pass: "PzuJQa5Brc4qq92p5Zgut44q"
