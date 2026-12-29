@@ -7,7 +7,7 @@
 // ---------------------------------------------------------
 const DEFAULT_MQTT = {
     broker: "broker.connectmq.com",
-    port: 8084,
+    port: 8083,
     user: "cmq_c5x5rztyxs85leo453",
     pass: "PzuJQa5Brc4qq92p5Zgut44q"
 };
