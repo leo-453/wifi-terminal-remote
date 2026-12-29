@@ -77,7 +77,7 @@ function connectMQTT() {
     const url = `wss://${mqttBroker}:${mqttPort}/mqtt`;
 
     client = mqtt.connect(url, {
-          clientId: remoteClientID,
+   //       clientId: remoteClientID,
         username: mqttUser,
         password: mqttPass,
         reconnectPeriod: 2000,
